@@ -42,3 +42,7 @@ Estimation of $\Omega_m$ and MB using Pantheon+ supernova observations, comparin
 **Lab 6 – Robustness to Real Sample Definition**
 
 Analysis of how the inferred $\Omega_m$ and $M_B$ change under different Pantheon+ sample definitions, keeping the model and full statistical and systematic covariance treatment fixed. The exercise includes redshift cuts, an uncertainty cut, survey exclusion, and diagnostic plots to distinguish sample sensitivity from a formal selection correction.
+
+**Lab 7 – Quasar Reverberation Mapping**
+
+Estimation of $H_beta$ time delays for 20 SDSS-RM quasars using continuum and emission-line observations. The analysis includes ICCF lag estimation, FR/RSS uncertainty, sampling and robustness diagnostics, comparison with published results, and assessment of suitability for further cosmological study.
