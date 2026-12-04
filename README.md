@@ -46,3 +46,7 @@ Analysis of how the inferred $\Omega_m$ and $M_B$ change under different Pantheo
 **Lab 7 – Quasar Reverberation Mapping**
 
 Estimation of $H_beta$ time delays for 20 SDSS-RM quasars using continuum and emission-line observations. The analysis includes ICCF lag estimation, FR/RSS uncertainty, sampling and robustness diagnostics, comparison with published results, and assessment of suitability for further cosmological study.
+
+**Lab 8 – Supernova–Quasar Cosmology and Paper Audit**
+
+Analysis of Pantheon+ supernova observations and a critical review of a joint SN–QSO cosmological study. The exercise includes full versus diagonal covariance fits, calibration degeneracies, residual diagnostics, and a selection experiment to distinguish reduced scatter from independent cosmological validation.
